@@ -38,13 +38,13 @@ Building secure, modern and high-performance web applications while continuously
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,prisma,supabase" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,supabase" />
 </p>
 
 ### Cybersecurity
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,git,github,cloudflare" />
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,cloudflare" />
 </p>
 
 ### Tools
@@ -57,23 +57,23 @@ Building secure, modern and high-performance web applications while continuously
 
 ## 📈 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=tokyonight&show_icons=true&hide_border=true)
+![](https://github-readme-stats.vercel.app/api?username=nurdexam&theme=tokyonight&show_icons=true&hide_border=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+![](https://github-readme-streak-stats.herokuapp.com/?user=nurdexam&theme=tokyonight&hide_border=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=nurdexam&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&margin-w=10)
+![](https://github-profile-trophy.vercel.app/?username=nurdexam&theme=tokyonight&no-frame=true&margin-w=10)
 
 ---
 
 ## 📊 Contribution Graph
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night)
+![](https://github-readme-activity-graph.vercel.app/graph?username=nurdexam&theme=tokyo-night)
 
 ---
 
@@ -81,9 +81,9 @@ Building secure, modern and high-performance web applications while continuously
 
 Portfolio → https://nurdexamportfolio.vercel.app
 
-GitHub → https://github.com/YOUR_USERNAME
+GitHub → https://github.com/nurdexam
 
-Email → your@email.com
+Email → nurdexam@email.com
 
 ---
 
