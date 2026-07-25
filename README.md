@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Nurdevtech
+# 👋 Hi, I'm Nurdexam
 
 <div align="center">
 
