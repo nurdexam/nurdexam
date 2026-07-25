@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🛡️ Cybersecurity Enthusiast • ⚛️ Frontend Developer • 🚀 Open Source
+### 🛡️ Cybersecurity Specialist • ⚛️ Frontend Developer • 🚀 Open Source
 
 Building secure, modern and high-performance web applications while continuously expanding my expertise in cybersecurity.
 
