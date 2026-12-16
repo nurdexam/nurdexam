@@ -1,0 +1,17 @@
+{
+  "name": "nurdexam-github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "sharp": "0.33.5",
+    "simple-icons": "14.2.0",
+    "subset-font": "2.1.0"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "username": "nurdexam",
+  "name": "Nurbol",
+  "role": "Full-stack Developer & Cybersecurity Specialist",
+  "location": "Astana, Kazakhstan",
+  "avatar": "profile/avatar.jpg",
+  "commits": [
+    {
+      "date": "2026-12",
+      "message": "feat: building independent products, full-stack platforms, APIs and automation tools"
+    },
+    {
+      "date": "2026-09",
+      "message": "learn: diving deeper into cybersecurity, computer science, algorithms and software architecture"
+    },
+    {
+      "date": "2025-06",
+      "message": "ship: developed web applications, mobile apps, Telegram bots, APIs and real-world digital solutions"
+    },
+    {
+      "date": "2022-01",
+      "message": "init: started my coding journey 4–5 years ago — from curiosity to building products used to solve real problems"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "Java",
+    "React",
+    "Next.js",
+    "React Native",
+    "Expo",
+    "Node.js",
+    "Tailwind CSS",
+    "Supabase",
+    "PostgreSQL",
+    "Prisma",
+    "Git",
+    "Docker",
+    "Linux"
+  ],
+  "projects": [
+    {
+      "name": "HostelApp",
+      "link": "https://github.com/nurdexam/hostelapp",
+      "description": "A mobile hostel management platform for handling rooms, guests, bookings and staff administration.",
+      "language": "TypeScript",
+      "tags": ["Mobile", "Expo", "Supabase"]
+    },
+    {
+      "name": "KazakhMusics API",
+      "link": "https://github.com/nurdexam/kazakhmusics-api",
+      "description": "A Kazakh music discovery API powering music search, track management and Telegram bot integration.",
+      "language": "TypeScript",
+      "tags": ["API", "Music", "PostgreSQL"]
+    },
+    {
+      "name": "HostelRegister",
+      "link": "https://github.com/nurdexam/hostelregister",
+      "description": "A hostel registration and subscription management platform with an application review system.",
+      "language": "TypeScript",
+      "tags": ["SaaS", "Next.js", "Supabase"]
+    },
+    {
+      "name": "Nurdevtech Portfolio",
+      "link": "https://nurdexam.ushqn.com",
+      "description": "A personal developer portfolio showcasing projects, skills, experience and creative web development.",
+      "language": "TypeScript",
+      "tags": ["Portfolio", "Next.js", "Frontend"]
+    }
+  ],
+  "links": {
+    "instagram": "https://instagram.com/nurdexam",
+    "github": "https://github.com/nurdexam",
+    "linkedin": "https://www.linkedin.com/in/nurbol-zhexenbi-8488ab422?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "email": "mailto:nurdexam@gmail.com"
+  },
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
