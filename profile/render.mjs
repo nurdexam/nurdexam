@@ -226,7 +226,7 @@ function getTechIcon(name) {
     instagram: "siInstagram",
     github: "siGithub",
     linkedin: "siLinkedin",
-    email: "siGmail",
+    whatsapp: "siWhatsapp",
   };
   const key = slugMap[name];
   const icon = key ? simpleIcons[key] : null;
@@ -831,7 +831,7 @@ async function renderLinkButton(mode, key, idx) {
     instagram: "Instagram",
     github: "GitHub",
     linkedin: "LinkedIn",
-    email: "Email",
+    whatsapp: "WhatsApp",
   };
   const label = labels[key] || key;
   const delay = (idx * 0.14).toFixed(2);

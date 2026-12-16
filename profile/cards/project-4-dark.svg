@@ -28,7 +28,7 @@
   
     <g class="proj-el" style="animation-delay:0.45s">
       <rect x="28" y="28" width="16" height="16" rx="4" fill="#E1141A"/>
-      <text x="54" y="42" font-size="19" font-weight="700" fill="#FBF3EC">Nurdevtech Portfolio</text>
+      <text x="54" y="42" font-size="19" font-weight="700" fill="#FBF3EC">Nurdexam Portfolio</text>
       <text x="602" y="42" font-size="16" fill="#A98F8B" text-anchor="end">↗</text>
 
       <text x="28" y="78" font-size="14" fill="#A98F8B">A personal developer portfolio showcasing projects,</text><text x="28" y="100" font-size="14" fill="#A98F8B">skills, experience and creative web development.</text>
