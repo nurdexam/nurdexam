@@ -59,18 +59,24 @@
         
           <rect x="750" y="110" width="11" height="11" rx="2" fill="#E1141A"/>
           <rect class="streak-hi" style="animation-delay:0.36s" x="750" y="110" width="11" height="11" rx="2" fill="#FF5A5E"/>
-        <rect x="750" y="124" width="11" height="11" rx="2" fill="#24100F"/>
+        
+          <rect x="750" y="124" width="11" height="11" rx="2" fill="#FF5A5E"/>
+          <rect class="streak-hi" style="animation-delay:0.40s" x="750" y="124" width="11" height="11" rx="2" fill="#FF5A5E"/>
+        
+          <rect x="750" y="138" width="11" height="11" rx="2" fill="#FF5A5E"/>
+          <rect class="streak-hi" style="animation-delay:0.44s" x="750" y="138" width="11" height="11" rx="2" fill="#FF5A5E"/>
+        
     <line x1="772" y1="74" x2="772" y2="210" stroke="#2E1A1C" stroke-width="2"/>
 
     <text x="795" y="98" font-size="14" fill="#A98F8B">Total Contributions</text>
-    <text x="795" y="128" font-size="28" font-weight="700" fill="#FBF3EC">820</text>
+    <text x="795" y="128" font-size="28" font-weight="700" fill="#FBF3EC">842</text>
 
     <text x="795" y="166" font-size="14" fill="#A98F8B">Current Streak</text>
-    <text x="795" y="194" font-size="22" font-weight="700" fill="#FBF3EC">10 days</text>
-    <text x="795" y="214" font-size="12" fill="#A98F8B">2026-12-20 → 2026-12-29</text>
+    <text x="795" y="194" font-size="22" font-weight="700" fill="#FBF3EC">12 days</text>
+    <text x="795" y="214" font-size="12" fill="#A98F8B">2026-12-20 → 2026-12-31</text>
 
     <text x="1030" y="98" font-size="14" fill="#A98F8B">Longest Streak</text>
-    <text x="1030" y="128" font-size="28" font-weight="700" fill="#FF5A5E">10 days</text>
-    <text x="1030" y="150" font-size="12" fill="#A98F8B">2026-12-20 → 2026-12-29</text>
+    <text x="1030" y="128" font-size="28" font-weight="700" fill="#FF5A5E">12 days</text>
+    <text x="1030" y="150" font-size="12" fill="#A98F8B">2026-12-20 → 2026-12-31</text>
   
 </svg>
