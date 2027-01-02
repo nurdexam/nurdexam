@@ -68,7 +68,7 @@
         
           <rect x="750" y="152" width="11" height="11" rx="2" fill="#9A1218"/>
           <rect class="streak-hi" style="animation-delay:0.48s" x="750" y="152" width="11" height="11" rx="2" fill="#FF5A5E"/>
-        
+        <rect x="750" y="166" width="11" height="11" rx="2" fill="#24100F"/>
     <line x1="772" y1="74" x2="772" y2="210" stroke="#2E1A1C" stroke-width="2"/>
 
     <text x="795" y="98" font-size="14" fill="#A98F8B">Total Contributions</text>
